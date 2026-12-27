@@ -1,5 +1,5 @@
 
-stream lit
+streamlit
 pandas
 scikit-learn
 
